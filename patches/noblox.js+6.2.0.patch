@@ -1,0 +1,13 @@
+diff --git a/node_modules/noblox.js/lib/groups/getGroups.js b/node_modules/noblox.js/lib/groups/getGroups.js
+index a2edcc7..f623916 100644
+--- a/node_modules/noblox.js/lib/groups/getGroups.js
++++ b/node_modules/noblox.js/lib/groups/getGroups.js
+@@ -61,7 +61,7 @@ function getGroups (userId) {
+             Rank: data.role.rank,
+             Role: data.role.name,
+             RoleId: data.role.id,
+-            EmblemUrl: groupThumbails.body.data.find(thumbnail => thumbnail.targetId === data.group.id).imageUrl
++            EmblemUrl: null
+           }
+           result.push(insertion)
+         })
